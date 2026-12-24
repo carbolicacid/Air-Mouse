@@ -45,8 +45,8 @@ Traditional mice require a flat surface to operate. This **Air Mouse** tracks ha
 3. **Data Processing and Filtering:** Raw values are converted and stabilized using filtering (Complementary/Kalman filter) before being mapped to cursor coordinates.
 4. **Wireless Transmission:** Acting as a **BLE HID** device, the ESP32 sends cursor movement, click, and scroll events to the host computer.
 
-![Circuit Diagram](assets/circuit_diagram.jpg)
-![Top View](assets/top_view.jpg)
+![Circuit Diagram](assets/circuit_diagram.jpeg)
+![Top View](assets/top_view.jpeg)
 
 ---
 
